@@ -53,8 +53,9 @@ export default function DetailsProject() {
         {/* <MainText name={project.name} /> */}
 
         <Hero
-          mainImage={project.mainImage}
-          title={project?.name} />
+          // mainImage={project.mainImage}
+          // title={project?.name}
+        />
 
         <ProjectDescription
           main={project.main_description}
