@@ -1,5 +1,4 @@
 // common/Pagination/Pagination.tsx
-import React from "react";
 
 interface Props {
   totalPages: number;

@@ -1,4 +1,3 @@
-import React from "react";
 import Promo from "../../../assets/videos/promo.gif";
 import Button from "../../common/Button/Button";
 

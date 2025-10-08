@@ -1,7 +1,4 @@
-import React from "react";
 import ProjectHero from "../../../../assets/images/project/hero.jpg";
-import AboutBottom from "../../../../assets/images/About/bottom.png";
-import AboutTop from "../../../../assets/images/About/top.png";
 import Button from "../../../common/Button/Button";
 
 const HeroProject = () => {

@@ -1,10 +1,10 @@
-import React, { useMemo } from "react";
-import MainText from "../../../common/mainText/MainText";
-import Container from "../../../common/Container";
-import { useFetchCategory } from "../../../../hooks/category/useCategory";
+import { useMemo } from "react";
+import { A11y, Autoplay, Navigation, Pagination } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay, A11y } from "swiper/modules";
+import { useFetchCategory } from "../../../../hooks/category/useCategory";
 import { useCategoryStore } from "../../../../store/useCategoryStore";
+import Container from "../../../common/Container";
+import MainText from "../../../common/mainText/MainText";
 
 export type CategoryItem = { id: number; name: string; image?: string | null };
 export type CategoryResponse = CategoryItem[];

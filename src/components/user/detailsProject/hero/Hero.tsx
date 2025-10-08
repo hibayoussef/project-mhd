@@ -1,5 +1,4 @@
 import React from "react";
-import imgHero from "../../../../assets/images/details/hero.jpg";
 
 const Hero: React.FC = ({ mainImage, title }: any) => {
   return (

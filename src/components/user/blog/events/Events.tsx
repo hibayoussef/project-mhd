@@ -1,15 +1,14 @@
 // components/home/EventSpotlightSwiper.tsx
-import React, { useMemo, useRef, useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
-import Container from "../../../common/Container";
+import { useMemo, useRef, useState } from "react";
 import { useFetchEvents } from "../../../../hooks/blog/useBlog"; // عدّل المسار إذا لزم
+import Container from "../../../common/Container";
 
 // Swiper
+// import "swiper/css";
+// import "swiper/css/effect-coverflow";
+// import "swiper/css/navigation";
+import { A11y, EffectCoverflow, Keyboard, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, EffectCoverflow, Keyboard, A11y } from "swiper/modules";
-import "swiper/css";
-import "swiper/css/navigation";
-import "swiper/css/effect-coverflow";
 
 const PLACEHOLDER =
   "data:image/svg+xml;utf8," +
@@ -62,7 +61,7 @@ type Card =
     };
 
 export default function EventSpotlightSwiper() {
-  const navigate = useNavigate();
+  // const navigate = useNavigate();
   const { data, isLoading, error } = useFetchEvents(); // يرجّع { success, event, projects }
   const event = data?.event;
   const projects = data?.projects ?? [];

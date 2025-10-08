@@ -17,12 +17,12 @@ export default function ProjectGallery() {
 
   const navigate = useNavigate();
 
-  const setSelectedCategoryId = useCategoryStore(
-    (s) => s.setSelectedCategoryId
-  );
-  const setShowAll = useCategoryStore((s) => s.setShowAll);
+  // const setSelectedCategoryId = useCategoryStore(
+  //   (s) => s.setSelectedCategoryId
+  // );
+  // const setShowAll = useCategoryStore((s) => s.setShowAll);
   const showAll = useCategoryStore((s) => s.showAll);
-  const selectedCategoryId = useCategoryStore((s) => s.selectedCategoryId);
+  const selectedCategoryId: any = useCategoryStore((s) => s.selectedCategoryId);
 
   const { data, isLoading, isError } = useFetchCategoryProject(
     showAll ? undefined : selectedCategoryId

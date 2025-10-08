@@ -1,12 +1,11 @@
-import React from "react";
 import { useParams } from "react-router-dom";
-import { useFetchShowProject } from "../../../hooks/project/useProject";
 import Container from "../../../components/common/Container";
 import MainText from "../../../components/common/mainText/MainText";
-import ProjectDetailsGallery from "../../../components/user/detailsProject/projectDetailsGallery/projectDetailsGallery";
-import ProjectDescription from "../../../components/user/detailsProject/projectDescription/ProjectDescription";
 import Hero from "../../../components/user/detailsProject/hero/Hero";
+import ProjectDescription from "../../../components/user/detailsProject/projectDescription/ProjectDescription";
+import ProjectDetailsGallery from "../../../components/user/detailsProject/projectDetailsGallery/projectDetailsGallery";
 import Recomnded from "../../../components/user/detailsProject/recomnded/Recomnded";
+import { useFetchShowProject } from "../../../hooks/project/useProject";
 
 const FALLBACK_IMG =
   "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop";
@@ -42,9 +41,9 @@ export default function DetailsProject() {
     );
   }
 
-  const project = data.project;
-  const exterior = project.images?.exterior?.map((i) => i.url) ?? [];
-  const interior = project.images?.interior?.map((i) => i.url) ?? [];
+  const project: any = data.project;
+  const exterior = project.images?.exterior?.map((i: any) => i.url) ?? [];
+  const interior = project.images?.interior?.map((i: any) => i.url) ?? [];
   if (exterior.length === 0 && project.mainImage)
     exterior.push(project.mainImage);
 
@@ -53,7 +52,9 @@ export default function DetailsProject() {
       <Container>
         {/* <MainText name={project.name} /> */}
 
-        <Hero mainImage={project.mainImage} title={project?.name} />
+        <Hero
+          mainImage={project.mainImage}
+          title={project?.name} />
 
         <ProjectDescription
           main={project.main_description}
@@ -67,10 +68,10 @@ export default function DetailsProject() {
           exteriorImages={exterior.length ? exterior : [FALLBACK_IMG]}
           interiorImages={interior.length ? interior : [FALLBACK_IMG]}
           details={project.details}
-          contractor={project.contractor}
-          location={project.location}
-          date={project.date}
-          categoryName={project.category_name}
+          // contractor={project.contractor}
+          // location={project.location}
+          // date={project.date}
+          // categoryName={project.category_name}
         />
 
         <Recomnded items={data.recommended} />

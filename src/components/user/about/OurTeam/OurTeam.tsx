@@ -1,8 +1,6 @@
 import React from "react";
-import Container from "../../../common/Container";
-import MainText from "../../../common/mainText/MainText";
-import ImgTeam from "../../../../assets/images/About/person.jpg";
 import { useFetchTeam } from "../../../../hooks/about/useAbout";
+import Container from "../../../common/Container";
 
 const OurTeam: React.FC = () => {
   const { data: teamMembers } = useFetchTeam();

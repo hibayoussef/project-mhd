@@ -1,9 +1,8 @@
 import { _axios } from "../../config/api/http-config";
 import type {
   CategoryItem,
-  CategoryProject,
   CategoryProjectResponse,
-  CategoryResponse,
+  CategoryResponse
 } from "../../types/category";
 
 export const _CategoryApi = {
@@ -12,7 +11,8 @@ export const _CategoryApi = {
     return res.data.data;
   },
 
-  async getCategoryProject(categoryId: number): Promise<CategoryProject> {
+  // async getCategoryProject(categoryId: number): Promise<CategoryProject> {
+  async getCategoryProject(categoryId: number): Promise<any> {
     const res = await _axios.get<CategoryProjectResponse>(
       `/category/${categoryId}`
     );

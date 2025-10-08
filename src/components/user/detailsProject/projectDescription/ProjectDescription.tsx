@@ -1,6 +1,5 @@
 // pages/user/DetailsProject/ProjectDescription.tsx
 import React from "react";
-import Container from "../../../common/Container";
 
 const ProjectDescription: React.FC<{
   main: string;

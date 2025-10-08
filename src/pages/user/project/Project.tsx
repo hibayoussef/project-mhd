@@ -1,7 +1,6 @@
-import React from "react";
-import HeroProject from "../../../components/user/project/Hero/Hero";
-import FilteredProject from "../../../components/user/project/FilteredProject/FilteredProject";
 import ContactCTA from "../../../components/common/ContactCTA/ContactCTA";
+import FilteredProject from "../../../components/user/project/FilteredProject/FilteredProject";
+import HeroProject from "../../../components/user/project/Hero/Hero";
 import ProjectGallery from "../../../components/user/project/ProjectGallery/ProjectGallery";
 
 function Project() {

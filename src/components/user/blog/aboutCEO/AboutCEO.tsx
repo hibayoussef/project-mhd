@@ -75,10 +75,10 @@
 //   );
 // }
 
-import React, { useMemo } from "react";
-import MainText from "../../../common/mainText/MainText";
-import Container from "../../../common/Container";
+import { useMemo } from "react";
 import { useFetchBlog } from "../../../../hooks/blog/useBlog";
+import Container from "../../../common/Container";
+import MainText from "../../../common/mainText/MainText";
 
 // Placeholders (تُستعمل إذا الـ API ما رجّع صور)
 import imgOne from "../../../../assets/images/Blog/about-1.jpg";

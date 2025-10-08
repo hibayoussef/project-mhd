@@ -1,7 +1,6 @@
-import React from "react";
-import Container from "../../../common/Container";
 import About1 from "../../../../assets/images/About/About-1.jpg";
 import About2 from "../../../../assets/images/About/About-2.jpg";
+import Container from "../../../common/Container";
 
 const AboutSecond = () => {
   return (

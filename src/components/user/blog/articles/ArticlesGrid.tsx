@@ -1,9 +1,8 @@
 // components/blog/ArticlesGrid.tsx
-import React, { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useFetchArticle } from "../../../../hooks/blog/useBlog";
-import PaginationProject from "../../../common/Pagination/Pagination";
-import { Link } from "react-router-dom";
 import MainText from "../../../common/mainText/MainText";
+import PaginationProject from "../../../common/Pagination/Pagination";
 
 const PLACEHOLDER =
   "data:image/svg+xml;utf8," +
@@ -17,7 +16,7 @@ export default function ArticlesGrid() {
   const [page, setPage] = useState(1);
 
   const perPage = 6;
-  const { data, isLoading, isFetching, error } = useFetchArticle(page, perPage);
+  const { data, isLoading, error } = useFetchArticle(page, perPage);
 
   const apiPage = data?.articles;
   const totalPages = Number(apiPage?.last_page) || 1;

@@ -52,10 +52,10 @@
 // export default ImageGallery;
 
 import React from "react";
+// import "swiper/css";
+// import "swiper/css/navigation";
+import { A11y, Keyboard, Mousewheel, Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Mousewheel, Keyboard, A11y } from "swiper/modules";
-import "swiper/css";
-import "swiper/css/navigation";
 
 type Props = {
   images: string[];
